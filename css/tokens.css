@@ -1,0 +1,66 @@
+/**
+ * Design tokens — alineados al system UI de CIDET Capacita
+ * Referencia: https://capacitate.cidet.org.co/
+ */
+:root {
+  /* Colores de marca */
+  --color-primary: #03D0FF;
+  --color-primary-dark: #002b35;
+  --color-accent: #FF5A72;
+  --color-accent-dark: #be001c;
+  --color-dark: #1D2128;
+  --color-muted: #666;
+  --color-muted-light: #888;
+  --color-border: #eee;
+  --color-border-light: #f0f0f0;
+  --color-bg: #f5f6fa;
+  --color-bg-alt: #f4f4f4;
+  --color-white: #ffffff;
+  --color-text-secondary: rgb(72, 82, 99);
+
+  /* Tipografía */
+  --font-family: "Sora", system-ui, -apple-system, sans-serif;
+  --font-weight-normal: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Espaciado */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+
+  /* Layout */
+  --container-max: 1200px;
+  --header-max: 1280px;
+  --header-offset: 100px;
+
+  /* Bordes y sombras */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --radius-pill: 50px;
+  --radius-btn: 0 0 16px;
+  --shadow-sm: 1px 4px 8px 0 rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 8px 24px rgba(29, 33, 40, 0.08);
+  --shadow-lg: 0 16px 40px rgba(29, 33, 40, 0.12);
+
+  /* Transiciones */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+
+  /* Focus */
+  --focus-ring: 3px solid rgba(3, 208, 255, 0.55);
+
+  /* Gráficos */
+  --chart-1: #03D0FF;
+  --chart-2: #FF5A72;
+  --chart-3: #1D2128;
+  --chart-4: #69e3ff;
+  --chart-5: #9b2940;
+}

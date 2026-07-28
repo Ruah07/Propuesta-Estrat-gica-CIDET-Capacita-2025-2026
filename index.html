@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Propuesta estratégica de nuevos cursos para CIDET Capacita 2025-2026. Análisis UX, portafolio, impacto y cronograma de implementación.">
+  <title>Propuesta Estratégica CIDET Capacita 2025-2026</title>
+
+  <link rel="icon" href="assets/logo-cidet-capacitacion.png?v=1" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="cidet-app">
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <a href="#contenido-principal" class="visually-hidden">Saltar al contenido principal</a>
+
+  <header class="main-header" role="banner">
+    <div class="header-content">
+      <a href="#" class="logo" aria-label="CIDET Capacitación — Inicio">
+        <img src="assets/logo-cidet-capacitacion.png?v=1" alt="CIDET Capacitación" class="logo__img" width="120" height="36">
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#analisis">Análisis</a></li>
+          <li><a href="#portafolio">Propuesta</a></li>
+          <li><a href="#impacto">Impacto</a></li>
+          <li><a href="#roadmap">Cronograma</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__inner">
+      <span class="badge badge--accent hero__badge">Estrategia 2025–2026</span>
+      <h1 id="hero-title" class="hero__title">
+        Transformación del <em>mercado educativo eléctrico</em>
+      </h1>
+      <p class="hero__lead">
+        Estrategia de crecimiento basada en UX Research y cambios normativos obligatorios en Colombia para 2025-2026.
+      </p>
+      <div class="hero__actions">
+        <a href="#portafolio" class="btn btn--primary">Ver propuesta de cursos</a>
+        <a href="#roadmap" class="btn btn--outline">Cronograma 2026</a>
+      </div>
+      <p class="hero__note">En vivo + material de apoyo + enfoque práctico.</p>
+      <div class="stats-grid" aria-label="Indicadores clave"></div>
+    </div>
+  </section>
+
+  <main id="contenido-principal">
+
+    <!-- 1. Análisis -->
+    <section id="analisis" class="section" aria-labelledby="analisis-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Sección 1</span>
+          <h2 id="analisis-title" class="section__title">Análisis de demanda y dolores (UX)</h2>
+          <p class="section__lead">
+            Nuestra investigación identifica cuatro perfiles clave cuyos dolores financieros y legales no están siendo atendidos por la competencia. La transición energética y los cambios en el RITEL han creado una urgencia de capacitación sin precedentes en sectores de construcción y mantenimiento industrial.
+          </p>
+        </header>
+
+        <div class="grid-2">
+          <article class="card chart-card reveal reveal-delay-1">
+            <h3 class="card__title">Proyección de demanda por segmento</h3>
+            <div class="chart-container">
+              <canvas id="demandChart" role="img" aria-label="Gráfico de barras con volumen de interés por segmento"></canvas>
+            </div>
+            <p class="chart-card__caption">
+              Volumen estimado de estudiantes potenciales. El sector de <strong>Infraestructura RITEL</strong> y <strong>Técnicos Independientes</strong> muestra el crecimiento más agresivo debido a las nuevas facultades de firma (15 kVA).
+            </p>
+          </article>
+
+          <article class="card reveal reveal-delay-2">
+            <h3 class="card__title">Principales dolores del usuario</h3>
+            <div class="pain-list" role="list">
+              <div class="pain-item" role="listitem">
+                <div class="pain-item__icon" aria-hidden="true"><i class="fa-solid fa-scale-balanced"></i></div>
+                <div>
+                  <p class="pain-item__title">Inseguridad legal</p>
+                  <p class="pain-item__text">Miedo a sanciones o rechazo de dictámenes por desconocimiento de las nuevas horas RITEL.</p>
+                </div>
+              </div>
+              <div class="pain-item" role="listitem">
+                <div class="pain-item__icon" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></div>
+                <div>
+                  <p class="pain-item__title">Pérdida de rentabilidad</p>
+                  <p class="pain-item__text">Empresas que pagan 19% de IVA innecesario en proyectos solares por falta de gestión UPME.</p>
+                </div>
+              </div>
+              <div class="pain-item" role="listitem">
+                <div class="pain-item__icon" aria-hidden="true"><i class="fa-solid fa-user-gear"></i></div>
+                <div>
+                  <p class="pain-item__title">Límite profesional</p>
+                  <p class="pain-item__text">Técnicos que no saben cómo monetizar su nueva capacidad de firmar hasta 15 kVA.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Portafolio -->
+    <section id="portafolio" class="section" aria-labelledby="portafolio-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Sección 2</span>
+          <h2 id="portafolio-title" class="section__title">Nueva propuesta de valor</h2>
+          <p class="section__lead">
+            Expansión del portafolio actual (ISO, RETIE tradicional) hacia nichos de alta especialización técnica y financiera. Formaciones diseñadas como inyectoras de ingresos para el estudiante, lo que justifica un ticket promedio más alto.
+          </p>
+        </header>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filtrar cursos por categoría">
+          <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all" type="button">Todos</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="b2b" type="button">B2B / Corporativo</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="normativo" type="button">Cumplimiento</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="tecnico" type="button">Técnico</button>
+        </div>
+
+        <div class="catalog-grid portfolio-grid">
+          <article class="catalog-card portfolio-card reveal" data-category="b2b">
+            <div class="catalog-card__media">
+              <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=640&q=80&auto=format" alt="" class="catalog-card__img" loading="lazy">
+              <span class="catalog-card__badge">B2B</span>
+              <img src="assets/logo-cidet-capacitacion.png?v=1" alt="CIDET Capacitación" class="catalog-card__brand">
+            </div>
+            <div class="catalog-card__body">
+              <h3 class="catalog-card__title">Estructuración UPME</h3>
+              <p class="catalog-card__excerpt">Enfoque B2B para directivos. Ahorro de impuestos en proyectos de Ley 1715.</p>
+              <div class="catalog-card__footer">
+                <p class="catalog-card__price">COP $ 1.850.000</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="catalog-card portfolio-card reveal reveal-delay-1" data-category="normativo">
+            <div class="catalog-card__media">
+              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=640&q=80&auto=format" alt="" class="catalog-card__img" loading="lazy">
+              <span class="catalog-card__badge">Normativo</span>
+              <img src="assets/logo-cidet-capacitacion.png?v=1" alt="CIDET Capacitación" class="catalog-card__brand">
+            </div>
+            <div class="catalog-card__body">
+              <h3 class="catalog-card__title">RITEL 2026 (60h)</h3>
+              <p class="catalog-card__excerpt">Certificación obligatoria para diseñadores de redes en propiedad horizontal.</p>
+              <p class="catalog-card__meta">60 Horas</p>
+              <div class="catalog-card__footer">
+                <p class="catalog-card__price">COP $ 1.280.000</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="catalog-card portfolio-card reveal reveal-delay-2" data-category="tecnico">
+            <div class="catalog-card__media">
+              <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=640&q=80&auto=format" alt="" class="catalog-card__img" loading="lazy">
+              <span class="catalog-card__badge">Técnico</span>
+              <img src="assets/logo-cidet-capacitacion.png?v=1" alt="CIDET Capacitación" class="catalog-card__brand">
+            </div>
+            <div class="catalog-card__body">
+              <h3 class="catalog-card__title">Técnico Master 15 kVA</h3>
+              <p class="catalog-card__excerpt">Taller para que técnicos aprendan a firmar diseños propios bajo Resolución 40304.</p>
+              <div class="catalog-card__footer">
+                <p class="catalog-card__price">COP $ 749.000</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="catalog-card portfolio-card reveal" data-category="tecnico">
+            <div class="catalog-card__media">
+              <img src="assets/electromovilidad.jpg" alt="Estación de carga para vehículos eléctricos" class="catalog-card__img" loading="lazy">
+              <span class="catalog-card__badge">Técnico</span>
+              <img src="assets/logo-cidet-capacitacion.png?v=1" alt="CIDET Capacitación" class="catalog-card__brand">
+            </div>
+            <div class="catalog-card__body">
+              <h3 class="catalog-card__title">Electromovilidad</h3>
+              <p class="catalog-card__excerpt">Diseño de estaciones de carga según Libro 3 del nuevo RETIE.</p>
+              <div class="catalog-card__footer">
+                <p class="catalog-card__price">COP $ 935.998</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="catalog-card portfolio-card reveal reveal-delay-1" data-category="normativo">
+            <div class="catalog-card__media">
+              <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=640&q=80&auto=format" alt="" class="catalog-card__img" loading="lazy">
+              <span class="catalog-card__badge">Normativo</span>
+              <img src="assets/logo-cidet-capacitacion.png?v=1" alt="CIDET Capacitación" class="catalog-card__brand">
+            </div>
+            <div class="catalog-card__body">
+              <h3 class="catalog-card__title">Seguridad NFPA 70B</h3>
+              <p class="catalog-card__excerpt">Mantenimiento preventivo obligatorio para evitar paradas de planta y multas.</p>
+              <div class="catalog-card__footer">
+                <p class="catalog-card__price">COP $ 1.050.000</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="catalog-card portfolio-card reveal reveal-delay-2" data-category="b2b">
+            <div class="catalog-card__media">
+              <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=640&q=80&auto=format" alt="" class="catalog-card__img" loading="lazy">
+              <span class="catalog-card__badge">B2B</span>
+              <img src="assets/logo-cidet-capacitacion.png?v=1" alt="CIDET Capacitación" class="catalog-card__brand">
+            </div>
+            <div class="catalog-card__body">
+              <h3 class="catalog-card__title">H2 Verde e ISO 50001</h3>
+              <p class="catalog-card__excerpt">Estrategias de descarbonización para grandes consumidores industriales.</p>
+              <div class="catalog-card__footer">
+                <p class="catalog-card__price">COP $ 1.580.000</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="portfolio-pricing-note reveal">
+          * Precios tentativos (COP) estimados con benchmark de formación eléctrica y normativa en Colombia (2025-2026). Incluyen prima por especialización, modalidad sincrónica y valor percibido de cumplimiento legal.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. Impacto -->
+    <section id="impacto" class="section" aria-labelledby="impacto-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Sección 3</span>
+          <h2 id="impacto-title" class="section__title">Impacto en el negocio</h2>
+        </header>
+
+        <div class="grid-2">
+          <article class="card chart-card reveal">
+            <div class="chart-container">
+              <canvas id="impactChart" role="img" aria-label="Gráfico de dona con composición de ingresos proyectada"></canvas>
+            </div>
+          </article>
+
+          <article class="highlight-box reveal reveal-delay-1">
+            <h3 class="highlight-box__title">¿Por qué cambiar el enfoque?</h3>
+            <p class="highlight-box__text">
+              Al introducir los cursos de <strong>Cumplimiento Obligatorio (RITEL/VE)</strong> y <strong>Ahorro Corporativo (UPME)</strong>, reducimos la dependencia de los cursos ISO básicos que tienen mayor competencia en el mercado.
+            </p>
+            <ul class="highlight-box__list">
+              <li>Captura de clientes B2B de alto valor.</li>
+              <li>Aumento del LTV (Lifetime Value) del estudiante.</li>
+              <li>Posicionamiento como autoridad en transición energética.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Cronograma -->
+    <section id="roadmap" class="section" aria-labelledby="roadmap-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Sección 4</span>
+          <h2 id="roadmap-title" class="section__title">Cronograma de implementación</h2>
+          <p class="section__lead">Hoja de ruta por fases para lanzar la nueva oferta formativa en el campus virtual.</p>
+        </header>
+
+        <div class="schedule-list">
+          <!-- Fase 1 -->
+          <article class="schedule-card reveal">
+            <span class="schedule-status">Fase 1</span>
+            <div class="schedule-date" aria-hidden="true">
+              <span class="day">Q3</span>
+              <span class="month">2025</span>
+            </div>
+            <div class="schedule-info">
+              <span class="cat-tag">Marketing</span>
+              <h3 class="schedule-title">Campaña de expectativa y webinars (Q3 2025)</h3>
+              <p class="schedule-desc">Lanzamiento de "Calculadora de Ahorro UPME" y webinars sobre la nueva vigencia del RITEL.</p>
+              <div class="meta-grid">
+                <span><i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Campaña digital</span>
+                <span><i class="fa-regular fa-clock" aria-hidden="true"></i> Q3 2025</span>
+                <span class="price-tag"><i class="fa-solid fa-tag" aria-hidden="true"></i> Webinars + UPME</span>
+              </div>
+              <div class="schedule-details" id="schedule-details-1">
+                <ul>
+                  <li>Landing de captación con calculadora interactiva</li>
+                  <li>Serie de 3 webinars gratuitos con expertos CIDET</li>
+                  <li>Email nurturing para empresas del sector eléctrico</li>
+                </ul>
+              </div>
+            </div>
+            <div class="schedule-action">
+              <button type="button" class="btn btn-secondary schedule-toggle" aria-expanded="false" aria-controls="schedule-details-1">
+                Ver detalle
+              </button>
+              <a href="#portafolio" class="btn btn--accent">Ver propuesta</a>
+            </div>
+          </article>
+
+          <!-- Fase 2 -->
+          <article class="schedule-card reveal reveal-delay-1">
+            <span class="schedule-status">Fase 2</span>
+            <div class="schedule-date" aria-hidden="true">
+              <span class="day">Q4</span>
+              <span class="month">2025</span>
+            </div>
+            <div class="schedule-info">
+              <span class="cat-tag">Comercial</span>
+              <h3 class="schedule-title">Black Friday / Cyber Days (Q4 2025)</h3>
+              <p class="schedule-desc">Preventa de los diplomados obligatorios 2026 con descuentos por pronto pago para empresas.</p>
+              <div class="meta-grid">
+                <span><i class="fa-solid fa-tags" aria-hidden="true"></i> Preventa corporativa</span>
+                <span><i class="fa-regular fa-clock" aria-hidden="true"></i> Q4 2025</span>
+                <span class="price-tag"><i class="fa-solid fa-tag" aria-hidden="true"></i> Diplomados 2026</span>
+              </div>
+              <div class="schedule-details" id="schedule-details-2">
+                <ul>
+                  <li>Paquetes corporativos con facturación anticipada</li>
+                  <li>Bundles RITEL + NFPA con descuento 2x1</li>
+                  <li>Campaña en redes y remarketing campus</li>
+                </ul>
+              </div>
+            </div>
+            <div class="schedule-action">
+              <button type="button" class="btn btn-secondary schedule-toggle" aria-expanded="false" aria-controls="schedule-details-2">
+                Ver detalle
+              </button>
+              <a href="#portafolio" class="btn btn--accent">Ver propuesta</a>
+            </div>
+          </article>
+
+          <!-- Fase 3 -->
+          <article class="schedule-card reveal reveal-delay-2">
+            <span class="schedule-status">Fase 3</span>
+            <div class="schedule-date" aria-hidden="true">
+              <span class="day">ENE</span>
+              <span class="month">2026</span>
+            </div>
+            <div class="schedule-info">
+              <span class="cat-tag">Operación</span>
+              <h3 class="schedule-title">Ejecución y certificación (2026)</h3>
+              <p class="schedule-desc">Inicio de cohortes sincrónicas de RITEL y estructuración de proyectos VE.</p>
+              <div class="meta-grid">
+                <span><i class="fa-solid fa-laptop" aria-hidden="true"></i> Virtual sincrónico</span>
+                <span><i class="fa-regular fa-clock" aria-hidden="true"></i> 2026</span>
+                <span class="price-tag"><i class="fa-solid fa-tag" aria-hidden="true"></i> RITEL + VE</span>
+              </div>
+              <div class="schedule-details" id="schedule-details-3">
+                <ul>
+                  <li>Primera cohorte RITEL 60h — enero 2026</li>
+                  <li>Lanzamiento Técnico Master 15 kVA</li>
+                  <li>Medición de NPS y tasa de recompra B2B</li>
+                </ul>
+              </div>
+            </div>
+            <div class="schedule-action">
+              <button type="button" class="btn btn-secondary schedule-toggle" aria-expanded="false" aria-controls="schedule-details-3">
+                Ver detalle
+              </button>
+              <a href="https://capacitate.cidet.org.co/cronograma/" class="btn btn--accent" target="_blank" rel="noopener noreferrer">Ir al campus</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="main-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#" class="footer-brand" aria-label="CIDET Capacitación">
+          <img src="assets/logo-cidet-capacitacion.png?v=1" alt="CIDET Capacitación" class="footer-brand__img" width="120" height="36">
+        </a>
+        <p class="footer-text">Propuesta estratégica de mercadeo — Campus Virtual 2025-2026</p>
+      </div>
+      <nav class="footer-links" aria-label="Enlaces del pie de página">
+        <a href="https://capacitate.cidet.org.co/" target="_blank" rel="noopener noreferrer">Plataforma</a>
+        <a href="https://capacitate.cidet.org.co/cronograma/" target="_blank" rel="noopener noreferrer">Cronograma</a>
+        <a href="mailto:capacitacion@cidet.org.co">Contacto</a>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2026 CIDET. Todos los derechos reservados.</p>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Volver arriba">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/charts.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
